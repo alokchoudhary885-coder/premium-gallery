@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: white;
+  overflow-x: hidden;
+
+  background: linear-gradient(135deg, #020617, #0f172a);
+}
+
+/* 🔥 Glow Layer */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(59,130,246,0.25), transparent 40%),
+    radial-gradient(circle at 80% 0%, rgba(168,85,247,0.25), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(236,72,153,0.2), transparent 50%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+}
